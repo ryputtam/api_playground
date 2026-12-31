@@ -1,0 +1,50 @@
+body {
+  --bg: #f4f6fb;
+  --text: #1a1f2b;
+  --accent: #1f5fbf;
+  --accent-text: #ffffff;
+
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+body.dark {
+  --bg: #121826;
+  --text: #e8ecf4;
+  --accent: #8ab4ff;
+  --accent-text: #121826;
+}
+
+button {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+#theme-toggle {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+}
+
+#advice {
+  font-size: 1.25rem;
+  max-width: 32rem;
+  margin: 2rem auto;
+}
