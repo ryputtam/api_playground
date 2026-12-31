@@ -47,4 +47,4 @@ A page with a button. Click it and the page calls the Advice Slip API
 - `script.js`: sends the request and displays the response
 - `style.css`: looks, including a dark mode toggle
 
-To run it, open `advice-box/index.html` in a browser. 
+**Live demo:** https://ryputtam.github.io/api_playground/advice-box/
